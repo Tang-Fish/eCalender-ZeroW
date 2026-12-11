@@ -1,5 +1,5 @@
 # eCalender-ZeroW
-Smart Calendar with Raspberry Pi Zero W
+The eCalendar Zero W is a spare laptop display with a Raspberry Pi Zero W and a N156BGA-EA3 Driver Board, its purpose is to act as a cheap alternative to the skylight calendar. You can load Raspberry pi OS on to the Pi and use Google Calendar or any software you prefer on it. You don't necessarily have to use Google Calendar; you can use it as a digital photo frame.
 
 # Gallery (CAD)
 <img width="960" height="360" alt="image" src="https://github.com/user-attachments/assets/aed7bb68-cf6b-4beb-a734-53dba78086d4" />
