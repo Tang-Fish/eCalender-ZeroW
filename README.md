@@ -11,3 +11,5 @@ N/A
 
 # Assembly 
 ## Wiring Diagram
+
+<img width="960" height="360" alt="image" src="https://github.com/user-attachments/assets/bf818c1c-8495-49fe-8e7a-21bb317d7f47" />
