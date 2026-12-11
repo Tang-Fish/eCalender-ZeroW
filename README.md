@@ -12,4 +12,4 @@ N/A
 # Assembly 
 ## Wiring Diagram
 
-<img width="660" height="300" alt="image" src="https://github.com/user-attachments/assets/bf818c1c-8495-49fe-8e7a-21bb317d7f47" />
+<img width="660" height="200" alt="image" src="https://github.com/user-attachments/assets/bf818c1c-8495-49fe-8e7a-21bb317d7f47" />
