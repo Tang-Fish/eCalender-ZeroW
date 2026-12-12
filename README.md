@@ -10,7 +10,7 @@ The eCalendar Zero W is a spare laptop display with a Raspberry Pi Zero W and a 
 N/A
 
 # Firmware
-There is no firmware; you can use Google Calendar in Fullscreen. 
+There is no firmware, you download Raspberry Pi OS; you can use Google Calendar in Fullscreen. 
 # Assembly 
 ## Wiring Diagram
 
